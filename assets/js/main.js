@@ -1,7 +1,6 @@
 (function() {
     emailjs.init("MOLz9b6qwqriXngEb");
 })();
-
 const contactForm = document.getElementById('contact-form');
 
 contactForm.addEventListener('submit', function(event) {
@@ -13,8 +12,8 @@ contactForm.addEventListener('submit', function(event) {
         didOpen: () => { Swal.showLoading(); }
     });
 
-    // 2. عملية الإرسال
-    emailjs.sendForm('service portfolio', 'template_xhjhk5o', this)
+    // تم تعديل 'service portfolio' إلى 'service_portfolio' بالـ Underscore
+    emailjs.sendForm('service_portfolio', 'template_xhjhk5o', this)
         .then(function() {
             Swal.fire({
                 title: 'تم بنجاح!',
@@ -24,15 +23,15 @@ contactForm.addEventListener('submit', function(event) {
             });
             contactForm.reset(); 
         }, function(error) {
+            console.error("EmailJS Error:", error);
             Swal.fire({
                 title: 'خطأ!',
-                text: 'عذراً، حدثت مشكلة في الإرسال.',
+                text: 'حدثت مشكلة: ' + (error.text || 'تأكد من الـ Service ID في حسابك'),
                 icon: 'error',
                 confirmButtonColor: '#d33'
             });
         });
 });
-
 const menuIcon = document.querySelector("#menu-icon");
 const navbar = document.querySelector(".navbar");
 
