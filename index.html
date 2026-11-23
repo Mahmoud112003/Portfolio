@@ -2,322 +2,673 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio </title>
-  <link rel="stylesheet" href="assets/css/style.css" />
-  <link rel="stylesheet" href="assets/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/responsef.css">
-  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <title>Mahmoud Ayman | React Frontend Developer</title>
+
+  <meta name="description"
+    content="Mahmoud Ayman is a React Frontend Developer building modern, responsive web applications using React, JavaScript, and TypeScript.">
+
+  <meta name="author" content="Mahmoud Ayman">
+  <meta name="theme-color" content="#111111">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mahmoud Ayman | React Frontend Developer">
+  <meta property="og:description"
+    content="Explore my frontend projects, technical skills, and professional background.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="YOUR_PORTFOLIO_PREVIEW_IMAGE_URL">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/image/favicon.svg">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
-  <!-- header section -->
-  <header>
-    <div class="container">
-      <a href="#home" class="logo"><span>M</span>AHMOUD</a>
-      <ul class="navbar active">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#project">Projects</a></li>
-        <li><a href="#contact">Contacts</a></li>
-      </ul>
-      <div class="menu-btn">
-        <i class='bx bx-menu' id="menu-icon"></i>
-      </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+
+      <a href="#home" class="logo" aria-label="Mahmoud Ayman home">
+        MA<span>.</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"
+        aria-controls="primary-navigation">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+      </button>
+
+      <nav class="nav" id="primary-navigation" aria-label="Primary navigation">
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+
+      </nav>
+
     </div>
   </header>
-  <!-- End -->
 
-  <!-- home section -->
-  <section class="home" id="home">
-    <div class="home-text">
-      <span>FrontEnd Developer</span>
-      <h1>Mahmoud Ayman</h1>
-      <p>
-        I am a passionate Frontend Developer with a strong interest in building <br>
-        responsive and user-friendly websites.
-      </p>
-      <div class="main-btn">
-        <a href="https://drive.google.com/file/d/1ACFGcuMM46U9pJ2ejz8qPtJq8Ym2CdYR/view?usp=drive_link" class="btn"
-          target="_blank"> Download CV</a>
-        <a href="#contact" class="btn two">Hire Me Now</a>
-      </div>
-    </div>
-    <div class="home-img">
-      <img src="assets/image/2024-03-06 at 01.27.08_4dd7b856.jpg" />
-    </div>
-  </section>
-  <!-- home end-->
-  <!----------------- share start----------------------->
-  <div class="share">
-    <p>Check Out My:</p>
-    <div class="social">
-      <a href="https://www.facebook.com/profile.php?id=100008210107430&locale=ar_AR" target="_blank"><i
-          class="fa-brands fa-facebook-f"></i></a>
-      <a href="https://www.linkedin.com/in/mahmoud-ayman55/" target="_blank"><i
-          class="fa-brands fa-linkedin-in"></i></a>
-      <a href="https://github.com/Mahmoud112003" target="_blank"><i class="fa-brands fa-github"></i></a>
-      <a href="https://www.instagram.com/mahmoud_ayman56/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-    </div>
-  </div>
-  <!----------------- share end----------------------->
 
-  <!----------------- about start----------------------->
-  <section class="about" id="about">
-    <div class="about-img">
-      <img src="assets/image/2024-03-06 at 01.27.08_4dd7b856.jpg" alt="">
-    </div>
-    <div class="about-content">
-      <h2>About <span>Me</span></h2>
-      <p>
-        I Am a passionate Frontend Developer focused on building responsive, modern, and user-friendly websites.
-        I enjoy turning ideas into interactive web experiences using HTML, CSS, JavaScript, and React.js.
-        Currently, I am improving my frontend skills by building real-world projects and learning new technologies.
-      </p>
-    </div>
+  <main>
 
-  </section>
-  <!----------------- about end----------------------->
+    <!-- Hero Section -->
+    <section class="hero" id="home">
 
-  <!----------------- services start----------------------->
-  <section class="services" id="services">
-    <h2 class="heading">
-      Services
-    </h2>
-    <div class="services-container">
-      <div class="service-box">
-        <div class="service-info">
-          <img src="assets/image/ux.png">
-          <h4>UI/UX Design</h4>
-          <p>
-            Designing clean and modern user interfaces with a focus on simplicity, usability, and better user experience
-            across all devices.
+      <div class="container hero-grid">
+
+        <div class="hero-content">
+
+          <p class="eyebrow">
+            Frontend Developer | React & TypeScript
           </p>
-        </div>
-      </div>
 
-      <div class="service-box">
-        <div class="service-info">
-          <img src="assets/image/front-end-programming.png">
-          <h4>Frontend Developer</h4>
-          <p>
-            Building responsive and interactive websites using HTML, CSS, JavaScript, and React.js with clean code and
-            smooth user experience.
+          <h1>Mahmoud Ayman</h1>
+
+          <p class="hero-text">
+            I build modern, responsive web applications using
+            React and TypeScript, focusing on clean code,
+            reusable components, and great user experiences.
           </p>
+
+          <div class="hero-actions">
+
+            <a class="button" href="#projects">
+              Explore My Work
+            </a>
+
+            <a class="button button-secondary" href="#contact">
+              Get In Touch
+            </a>
+
+          </div>
+
+          <div class="social-links" aria-label="Social links">
+
+            <a href="https://github.com/Mahmoud112003" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              GitHub
+            </a>
+
+            <a href="https://linkedin.com/in/mahmoud-ayman55" target="_blank" rel="noopener noreferrer"
+              aria-label="LinkedIn">
+              LinkedIn
+            </a>
+
+            <a href="mailto:mahmod.ayman451@gmail.com" data-email-link aria-label="Email">
+              Email
+            </a>
+
+          </div>
+
         </div>
+
+        <div class="hero-image">
+
+          <img src="assets/image/2.jpeg" alt="Mahmoud Ayman - Frontend Developer" fetchpriority="high">
+
+        </div>
+
       </div>
 
-      <div class="service-box">
-        <div class="service-info">
-          <img src="assets/image/back.png">
-          <h4>Backend Developer</h4>
+    </section>
+
+
+    <!-- About Section -->
+    <section class="section" id="about">
+
+      <div class="container section-grid">
+
+        <div>
+
+          <p class="section-label">About Me</p>
+
+          <h2>
+            Building web applications through clean code
+            and thoughtful design.
+          </h2>
+
+        </div>
+
+        <div class="section-copy">
+
           <p>
-            Creating basic backend functionalities and working with databases to support dynamic web applications and
-            improve website performance.
+            I am a React-focused Frontend Developer with a
+            strong interest in building modern, responsive,
+            and user-friendly web applications. I work with
+            React, TypeScript, JavaScript, and Redux Toolkit
+            to create reusable components and maintainable
+            interfaces.
           </p>
+
+          <p>
+            I have completed the DEPI React Frontend training
+            and the NTI MEAN-Stack program (120 training hours),
+            achieving a final score of 93%. Through these
+            programs and my personal projects, I have gained
+            practical experience in frontend development and
+            full-stack fundamentals.
+          </p>
+
+          <p>
+            I am currently a fourth-year Business Information
+            Systems student, continuously developing my
+            technical skills and seeking opportunities to
+            grow as a Frontend Developer.
+          </p>
+
         </div>
-      </div>
-    </div>
-  </section>
-  <!----------------- services end----------------------->
-  <!----------------- skills start----------------------->
-  <section class="skills" id="skills">
-    <h2 class="heading">My <span>Skills</span></h2>
 
-    <div class="skills-container">
-
-      <div class="skill-box">
-        <i class="fa-brands fa-html5"></i>
-        <h3>HTML5</h3>
       </div>
 
-      <div class="skill-box">
-        <i class="fa-brands fa-css3-alt"></i>
-        <h3>CSS3</h3>
-      </div>
+    </section>
 
-      <div class="skill-box">
-        <i class="fa-brands fa-js"></i>
-        <h3>JavaScript</h3>
-      </div>
 
-      <div class="skill-box">
-        <i class="fa-brands fa-react"></i>
-        <h3>React.js</h3>
-      </div>
+    <!-- What I Do Section -->
+    <section class="section" id="services">
 
-      <div class="skill-box">
-        <i class="fa-brands fa-bootstrap"></i>
-        <h3>Bootstrap</h3>
-      </div>
+      <div class="container">
 
-      <div class="skill-box">
-        <i class="fa-brands fa-github"></i>
-        <h3>Git & GitHub</h3>
-      </div>
-      <div class="skill-box">
-        <i class="fa-brands fa-node-js"></i>
-        <h3>Node.js</h3>
-      </div>
-      <div class="skill-box">
-        <i class="fa-brands fa-typescript"></i>
-        <h3>TypeScript</h3>
-      </div>
+        <p class="section-label">What I Do</p>
 
-    </div>
-  </section>
-  <!----------------- skills end----------------------->
-  <!----------------- project start----------------------->
+        <h2>How I build for the web</h2>
 
-  <section class="projects" id="project">
-    <h2 class="heading">Projects</h2>
-    <div class="projects-box">
-      <div class="project-card">
-        <img src="assets/image/Screenshot 2026-05-20 193210.png">
-        <h3>Medical Platform</h3>
-        <p>Medilo is a medical appointment platform developed using React.js that helps improve healthcare accessibility
-          and user experience. It allows patients to browse medical services and book appointments easily with a clean
-          and responsive interface similar to platforms like Vezeeta.</p>
-        <div class="btn">
-          <a href="https://peaceful-bunny-ff84ab.netlify.app" target="_blank">
-            Live Demo
-          </a>
+        <div class="services-grid">
+
+          <article class="card">
+
+            <h3>Frontend Development</h3>
+
+            <p>
+              Building responsive and user-friendly interfaces
+              using React, JavaScript, and TypeScript.
+            </p>
+
+          </article>
+
+          <article class="card">
+
+            <h3>State Management</h3>
+
+            <p>
+              Managing application state and building
+              reusable components with Redux Toolkit.
+            </p>
+
+          </article>
+
+          <article class="card">
+
+            <h3>API Integration</h3>
+
+            <p>
+              Working with backend services and dynamic data
+              to build functional web applications.
+            </p>
+
+          </article>
+
         </div>
-        <div class="btn two">
-          <a href="https://github.com/your-username/your-repo" target="_blank">
-            GitHub
-          </a>
-        </div>
+
       </div>
 
-      <div class="project-card">
-        <img src="assets/image/image.png">
-        <h3>kham store</h3>
-        <p>KHAM | E-commerce Fashion Store
-          "A full-featured e-commerce platform designed to provide a seamless shopping experience. The project includes
-          a dynamic product catalog, size/color selection with real-time stock management (Out-of-Stock feature), and a
-          comprehensive Admin Dashboard for inventory management. The platform is built to be mobile-responsive and
-          optimized for high performance."
-     
+    </section>
+
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+
+      <div class="container">
+
+        <p class="section-label">Technical Skills</p>
+
+        <h2>Tools and technologies</h2>
+
+        <ul class="skills-list" aria-label="Technical skills">
+
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <g fill="none" stroke="#61dafb" stroke-width="1.7">
+                <ellipse cx="16" cy="16" rx="14" ry="5.5" />
+                <ellipse cx="16" cy="16" rx="14" ry="5.5" transform="rotate(60 16 16)" />
+                <ellipse cx="16" cy="16" rx="14" ry="5.5" transform="rotate(120 16 16)" />
+              </g>
+              <circle cx="16" cy="16" r="2.3" fill="#61dafb" />
+            </svg>
+            React.js
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <rect x="3" y="3" width="26" height="26" rx="4" fill="#f7df1e" />
+              <path
+                d="M17.8 23.4c.5.9 1.1 1.4 2.2 1.4 1 0 1.6-.5 1.6-1.2 0-.8-.6-1.1-1.8-1.6l-.6-.3c-1.8-.8-3-1.8-3-3.9 0-1.9 1.4-3.4 3.7-3.4 1.6 0 2.8.6 3.6 2.1l-2 1.3c-.4-.8-.8-1.1-1.6-1.1-.7 0-1.1.4-1.1 1 0 .7.4 1 1.5 1.5l.6.3c2.2.9 3.4 1.9 3.4 4 0 2.3-1.8 3.6-4.2 3.6-2.4 0-3.9-1.1-4.7-2.6zm-8.6.2c.4.7.7 1.2 1.6 1.2.8 0 1.3-.3 1.3-1.6v-8.6h2.6v8.7c0 2.7-1.6 3.9-3.8 3.9-2 0-3.2-1-3.8-2.3z"
+                fill="#171717" />
+            </svg>
+            JavaScript (ES6+)
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <path fill="#3178c6" d="M4 3h24v26H4z" />
+              <path fill="#fff"
+                d="M14.2 13h8.5v2.2h-3v9h-2.5v-9h-3zm-7.5 8.6 2.1-1.3c.4.8 1 1.4 2 1.4.8 0 1.3-.4 1.3-1s-.5-.9-1.4-1.3l-.5-.2c-1.6-.7-2.6-1.5-2.6-3.2 0-1.6 1.2-2.8 3.1-2.8 1.4 0 2.4.5 3.1 1.8l-2 1.3c-.4-.7-.7-.9-1.2-.9s-.9.3-.9.8.3.8 1.1 1.2l.5.2c1.9.8 2.9 1.7 2.9 3.4 0 1.9-1.5 3-3.5 3-1.9 0-3.2-.9-3.9-2.4" />
+            </svg>
+            TypeScript
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <path fill="#e44d26" d="M4 2h24l-2.2 25L16 30 6.2 27z" />
+              <path fill="#f16529" d="M16 4h9.3l-2 21.3-7.3 2z" />
+              <path fill="#fff"
+                d="M9 8h14l-.3 3H12.3l.3 3h9.8l-.8 9-5.6 1.8-5.6-1.8-.4-4.8h3l.2 2.5 2.8.8 2.8-.8.3-4.7H9.8z" />
+            </svg>
+            HTML5
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <path fill="#1572b6" d="M4 2h24l-2.2 25L16 30 6.2 27z" />
+              <path fill="#33a9dc" d="M16 4h9.3l-2 21.3-7.3 2z" />
+              <path fill="#fff"
+                d="M9 8h14l-.3 3H12.3l.2 2.5h10l-.8 9-5.7 1.8-5.5-1.8-.3-4.3h3l.2 2 2.7.8 2.8-.8.3-3.8H9.9z" />
+            </svg>
+            CSS3
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="m16 2 13 7v14l-13 7-13-7V9z" fill="#764abc" />
+              <g fill="none" stroke="#fff" stroke-width="1.8">
+                <path d="M9 11c4 0 5 10 10 10 2 0 3-1 4-2" />
+                <path d="M9 21c4 0 5-10 10-10 2 0 3 1 4 2" />
+              </g>
+              <g fill="#fff">
+                <circle cx="9" cy="11" r="2" />
+                <circle cx="9" cy="21" r="2" />
+                <circle cx="23" cy="11" r="2" />
+                <circle cx="23" cy="21" r="2" />
+              </g>
+            </svg>
+            Redux Toolkit
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M3 9c5-7 11 7 15 0s9-2 11-1M3 17c5-7 11 7 15 0s9-2 11-1M3 25c5-7 11 7 15 0s9-2 11-1" fill="none"
+                stroke="#38bdf8" stroke-linecap="round" stroke-width="3" />
+            </svg>
+            Tailwind CSS
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <rect x="5" y="3" width="16" height="24" rx="2.5" fill="none" stroke="#a78bfa" stroke-width="2" />
+              <path d="M9 7h8M11 23h4" stroke="#a78bfa" stroke-linecap="round" stroke-width="2" />
+              <rect x="17" y="11" width="12" height="18" rx="2" fill="#191424" stroke="#c4b5fd" stroke-width="2" />
+              <path d="M20 14h6M21 25h4" stroke="#c4b5fd" stroke-linecap="round" stroke-width="1.5" />
+            </svg>
+            Responsive Design
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <g fill="none" stroke="#9b6cff" stroke-width="2">
+                <circle cx="7" cy="16" r="3" />
+                <circle cx="25" cy="7" r="3" />
+                <circle cx="25" cy="25" r="3" />
+                <path d="m10 15 12-6M10 17l12 6" />
+              </g>
+            </svg>
+            REST APIs
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 3 27 9v14l-11 6L5 23V9z" fill="none" stroke="#f05032" stroke-width="2.5" />
+              <path d="M10 10v12m0-7 6-4m0 0v9m0-9 6 4" fill="none" stroke="#f05032" stroke-linecap="round"
+                stroke-width="2" />
+              <circle cx="10" cy="10" r="2" fill="#f05032" />
+              <circle cx="16" cy="11" r="2" fill="#f05032" />
+              <circle cx="22" cy="15" r="2" fill="#f05032" />
+              <circle cx="16" cy="20" r="2" fill="#f05032" />
+            </svg>
+            Git &amp; GitHub
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="m18 2 8 8-7 20-8-9z" fill="#ffca28" />
+              <path d="m18 2 8 8-7 4z" fill="#ffa000" />
+              <path d="m11 21 8 9-14-5z" fill="#f57c00" />
+              <path d="m11 21 7-19-6 21z" fill="#ff8f00" />
+            </svg>
+            Firebase
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="m16 2 13 7v14l-13 7L3 23V9z" fill="none" stroke="#83cd29" stroke-width="2.5" />
+              <text x="16" y="20" fill="#83cd29" font-family="Arial, sans-serif" font-size="12" font-weight="700"
+                text-anchor="middle">JS</text>
+            </svg>
+            Node.js
+          </li>
+          <li>
+            <svg class="skill-icon" viewBox="0 0 32 32" aria-hidden="true">
+              <path d="M16 3c-5 0-9 2-9 5v16c0 3 4 5 9 5s9-2 9-5V8c0-3-4-5-9-5Z" fill="#13aa52" />
+              <path d="M7 8c0 3 4 5 9 5s9-2 9-5M7 16c0 3 4 5 9 5s9-2 9-5" fill="none" stroke="#e8fff1"
+                stroke-width="1.3" />
+              <path d="M20 5c2-3 6-2 7 0-2 3-4 4-7 3" fill="#e8fff1" />
+            </svg>
+            MongoDB
+          </li>
+
+        </ul>
+
+      </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+
+      <div class="container">
+
+        <p class="section-label">Projects</p>
+
+        <h2>Selected work</h2>
+
+        <div class="projects-grid">
+
+
+          <!-- KHAM Store -->
+          <article class="project-card">
+
+            <img src="assets/image/Screenshot 2026-11-23 133358.png" alt="KHAM Store ecommerce website preview"
+              loading="lazy">
+
+            <div class="project-content">
+
+              <h3>KHAM Store</h3>
+
+              <p>
+                A fashion e-commerce platform featuring
+                product browsing, shopping cart, checkout,
+                and inventory management.
+              </p>
+
+              <p class="project-tech">
+                HTML · CSS · JavaScript · Firebase
+              </p>
+
+              <div class="project-actions">
+
+                <a class="button" href="https://kham-store.vercel.app" target="_blank" rel="noopener noreferrer">
+                  Live Demo
+                </a>
+
+                <a class="button button-secondary" href="https://github.com/Mahmoud112003/KHAM-STORE" target="_blank"
+                  rel="noopener noreferrer">
+                  Source Code
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- Medilo -->
+          <article class="project-card">
+
+            <img src="assets/image/medilo.png" alt="Medilo medical platform preview" loading="lazy">
+
+            <div class="project-content">
+
+              <h3>Medilo</h3>
+
+              <p>
+                A medical appointment platform designed to
+                help users explore healthcare services and
+                book medical appointments through a
+                user-friendly interface.
+              </p>
+
+              <p class="project-tech">
+                React · Frontend Development
+              </p>
+
+              <div class="project-actions">
+
+                <a class="button" href="https://peaceful-bunny-ff84ab.netlify.app" target="_blank"
+                  rel="noopener noreferrer">
+                  Live Demo
+                </a>
+
+                <a class="button button-secondary" href="https://github.com/Mahmoud112003/DEPI-Project" target="_blank"
+                  rel="noopener noreferrer">
+                  Source Code
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- Recipe Sharing -->
+          <article class="project-card">
+            <img src="assets/image/Screenshot 2026-11-23 142615.png" alt="Recipe Sharing platform preview"
+              loading="lazy">
+
+            <div class="project-content">
+
+              <h3>Recipe Sharing</h3>
+
+              <p>
+                A recipe-sharing web application built to
+                explore reusable components and user-generated
+                content through an interactive experience.
+              </p>
+
+              <p class="project-tech">
+                Web Development
+              </p>
+
+              <div class="project-actions">
+                <a class="button" href="https://recipe-sharing-demo-eight.vercel.app" target="_blank"
+                  rel="noopener noreferrer">
+                  Live Demo
+                </a>
+
+                <a class="button button-secondary" href="https://github.com/Mahmoud112003/Recipe_sharing_web" target="_blank"
+                  rel="noopener noreferrer">
+                  Source Code
+                </a>
+              </div>
+
+            </div>
+
+          </article>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+
+      <div class="container">
+
+        <p class="section-label">
+          Certifications & Training
         </p>
-        <div class="btn">
-          <a href="https://kham-store.vercel.app/" target="_blank">
-            Live Demo
-          </a>
+
+        <h2>Learning and professional development</h2>
+
+        <div class="timeline-grid">
+
+
+          <article class="timeline-card">
+
+            <p class="timeline-date">2026</p>
+
+            <h3>NTI MEAN-Stack Development</h3>
+
+            <p>
+              120 Training Hours · Final Score: 93%
+            </p>
+
+          </article>
+
+
+          <article class="timeline-card">
+
+            <p class="timeline-date">2025</p>
+
+            <h3>DEPI React Frontend Development</h3>
+
+            <p>
+              Digital Egypt Pioneers Initiative · MCIT
+            </p>
+
+          </article>
+
+
+          <article class="timeline-card">
+
+            <p class="timeline-date">2024</p>
+
+            <h3>AI Career Essentials</h3>
+
+            <p>
+              ALX
+            </p>
+
+          </article>
+
+
+          <article class="timeline-card">
+
+            <p class="timeline-date">2025</p>
+
+            <h3>English Language B1</h3>
+
+            <p>
+              4level1
+            </p>
+
+          </article>
+
+
         </div>
-        <div class="btn two">
-          <a href="https://github.com/your-username/your-repo" target="_blank">
+
+      </div>
+
+    </section>
+
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+
+      <div class="container">
+
+        <p class="section-label">Education</p>
+
+        <h2>Academic background</h2>
+
+        <div class="timeline-grid">
+
+          <article class="timeline-card">
+
+            <p class="timeline-date">
+              Expected Graduation: 2027
+            </p>
+
+            <h3>Thebes Academy</h3>
+
+            <p>
+              Bachelor of Business Information Systems (BIS)
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+
+      <div class="container">
+
+        <p class="section-label">Contact</p>
+
+        <h2>Have an opportunity in mind?</h2>
+
+        <a class="contact-email" href="mailto:mahmod.ayman451@gmail.com" data-email-link>
+          <span data-email-text>mahmod.ayman451@gmail.com</span>
+        </a>
+
+        <div class="contact-links">
+
+          <a class="button button-secondary"
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mahmod.ayman451@gmail.com&amp;su=Hello%20Mahmoud"
+            data-gmail-link target="_blank" rel="noopener noreferrer">
+            Open in Gmail
+          </a>
+
+          <button class="button button-secondary copy-email-button" id="copy-email-button" type="button">
+            Copy email
+          </button>
+
+          <a class="button button-secondary" href="https://linkedin.com/in/mahmoud-ayman55" target="_blank"
+            rel="noopener noreferrer">
+            LinkedIn
+          </a>
+
+          <a class="button button-secondary" href="https://github.com/Mahmoud112003" target="_blank"
+            rel="noopener noreferrer">
             GitHub
           </a>
-        </div>
-      </div>
 
-
-      <div class="project-card">
-        <img src="assets/image/Screenshot 2026-05-20 194146.png">
-        <h3>To-Do list</h3>
-        <p>A simple and interactive To-Do List web application built with HTML, CSS, and JavaScript.
-          This project allows users to manage their tasks efficiently with features like adding, deleting, completing
-          tasks, a task counter, local storage, a clear all button, and drag & drop reordering.
-
-          Features
-          Add new tasks
-          Mark tasks as completed
-          Delete individual tasks
-          Clear all tasks
-          Task counter
-          Tasks saved in LocalStorage (persist after page refresh)
-          Add task by pressing Enter key</p>
-        <div class="btn">
-          <a href="https://kham-store.vercel.app/home.html" target="_blank">
-            Live Demo
-          </a>
-        </div>
-        <div class="btn two">
-          <a href="https://github.com/Mahmoud112003/KHAM-STORE.git" target="_blank">
-            GitHub
-          </a>
-        </div>
-      </div>
-      <div class="project-card">
-        <img src="assets/image/Screenshot 2026-05-20 194425.png">
-        <h3>Calculator Web App</h3>
-        <p>A responsive calculator web application built using HTML, CSS, and JavaScript. It performs basic arithmetic
-          operations with a clean and interactive user interface.</p>
-        <div class="btn">
-          <a href=" https://mahmoud112003.github.io/Calculator/" target="_blank">
-            Live Demo
-          </a>
-        </div>
-        <div class="btn two">
-          <a href="https://github.com/Mahmoud112003/Calculator.git" target="_blank">
-            GitHub
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!----------------- project end----------------------->
-
-  <!----------------- contact start----------------------->
-  <section class="contact" id="contact">
-    <h2 class="heading">Contact <span>Me</span></h2>
-
-    <form id="contact-form">
-      <div class="input-group">
-
-        <div class="input-box">
-          <input type="text" name="name" placeholder="Full Name" required>
-          <input type="email" name="email" placeholder="Email" required>
-        </div>
-
-        <div class="input-box">
-          <input type="tel" name="phone" placeholder="Phone Number">
-          <input type="text" name="subject" placeholder="Subject">
         </div>
 
       </div>
 
-      <div class="input-group-2">
-        <textarea name="message" placeholder="Your Message" cols="50" rows="10" required></textarea>
-      </div>
+    </section>
 
-      <input type="submit" value="Send Message" class="btn">
-    </form>
-  </section>
-  <!----------------- contact end----------------------->
-  <!-- footer section -->
+  </main>
+
+
+  <!-- Footer -->
   <footer class="footer">
-    <div class="icons">
-      <div class="social">
-        <a href="https://www.facebook.com/profile.php?id=100008210107430&locale=ar_AR" target="_blank"><i
-            class="fa-brands fa-facebook-f"></i></a>
-        <a href="https://www.linkedin.com/in/mahmoud-ayman55/" target="_blank"><i
-            class="fa-brands fa-linkedin-in"></i></a>
-        <a href="https://github.com/Mahmoud112003" target="_blank"><i class="fa-brands fa-github"></i></a>
-        <a href="https://www.instagram.com/mahmoud_ayman56/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-      </div>
+
+    <div class="container">
+
+      <p>
+        &copy; <span id="current-year"></span>
+        Mahmoud Ayman.
+      </p>
+
     </div>
-    <ul class="list">
-      <li>
-        <a href="#">FAQ</a>
-      </li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#project">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <p class="copyright">
-      @ Made by Mahmoud ayman
-    </p>
+
   </footer>
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-  <script src="assets/js/all.min.js"></script>
+
+
+  <!-- JavaScript -->
   <script src="assets/js/main.js"></script>
 
 </body>
